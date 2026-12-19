@@ -1,6 +1,6 @@
 # Customer Shopping Behavior Analysis
 
-An end-to-end data analytics project using **Python, Microsoft SQL Server, and Power BI** to explore customer purchasing patterns, product categories, spending, discounts, subscriptions, and customer loyalty.
+An end-to-end data analytics project using **Python, Microsoft SQL Server, and Power BI** to explore customer purchasing patterns, product categories, spending, discounts, subscriptions, and Customer loyalty.
 
 ## Business Problem
 
