@@ -15,7 +15,7 @@ A retail company wants to understand customer shopping behavior to improve sales
 
 ## Tools & Technologies
 
-- **Python:** pandas, SQLAlchemy, pyodbc
+- **Python:** pandas, SQLAlchemy, Pyodbc
 - **Database:** Microsoft SQL Server
 - **Visualization:** Microsoft Power BI
 - **Notebook:** Jupyter Notebook
