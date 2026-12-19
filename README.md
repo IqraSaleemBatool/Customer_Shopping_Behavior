@@ -9,7 +9,7 @@ A retail company wants to understand customer shopping behavior to improve sales
 ## Project Objectives
 
 - Clean and prepare the customer shopping dataset with Python.
-- Engineer useful analytical features such as age groups and purchase-frequency days.
+- Engineer useful analytical features such as age groups and Purchase-frequency days.
 - Use SQL Server to answer business questions about revenue, products, discounts, subscriptions, and loyalty.
 - Build an interactive Power BI dashboard for exploring customer and sales patterns.
 
